@@ -7,9 +7,7 @@
 	<a href="https://www.android.com">
 		<img src="https://img.shields.io/badge/platform-Android-yellow.svg" alt="platform">
 	</a>
-	<a href="https://android-arsenal.com/api?level=21">
-		<img src="https://img.shields.io/badge/API-24%2B-brightgreen.svg?style=flat" alt="API">
-	</a>
+	<img src="https://img.shields.io/badge/API-24%2B-brightgreen.svg?style=flat" alt="API">
 	<a href="https://central.sonatype.com/artifact/com.rejowan/ccpc">
 		<img src="https://img.shields.io/maven-central/v/com.rejowan/ccpc" alt="Maven Central">
 	</a>
